@@ -1,111 +1,77 @@
 <div align="center">
 
-<img src="assets/data-science-hero.png" width="100%" alt="Basumati Pradhan - Aspiring Data Scientist"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:101827,50:253B63,100:6655A5&text=BASUMATI%20PRADHAN&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST&descSize=18&descAlignY=62" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2800&pause=900&color=8B9DFF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Data+Science;Machine+Learning+%7C+Data+Analytics;Python+%7C+SQL+%7C+Generative+AI;Turning+Data+into+Meaningful+Insights;Learning+%E2%80%A2+Building+%E2%80%A2+Innovating" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=800&color=9B8CFF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Scientist;Machine+Learning+%7C+Data+Analytics;Python+%7C+SQL+%7C+Artificial+Intelligence;Turning+Data+into+Meaningful+Insights" />
+<a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B9DFF?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:basumatipradhan06@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-C084FC?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
+&nbsp;
+<a href="https://github.com/basu0-1">
+<img src="https://img.shields.io/badge/GitHub-Explore-64748B?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
-<img src="https://cdn.simpleicons.org/linkedin/7AA2F7" height="22" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:basumatipradhan06@gmail.com">
-<img src="https://cdn.simpleicons.org/gmail/EA8B8B" height="22" alt="Email"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/basu0-1">
-<img src="https://cdn.simpleicons.org/github/C9D1D9" height="22" alt="GitHub"/>
-</a>
-
-<br/>
-
-<sub>✦ Learn • Explore • Build • Innovate ✦</sub>
+<img src="https://komarev.com/ghpvc/?username=basu0-1&label=PROFILE+VIEWS&color=6655A5&style=flat-square"/>
 
 </div>
 
 ---
 
-<h2 align="center">🌌 About Me</h2>
+## 👩🏻‍💻 About Me
 
-Hello! I'm **Basumati Pradhan**, an Artificial Intelligence and Data Science student with a passion for discovering patterns in data and developing intelligent solutions.
+Hello! I'm **Basumati Pradhan**, an Artificial Intelligence and Data Science student passionate about exploring data, building intelligent applications, and solving real-world problems.
 
-- 🎓 B.Tech in Artificial Intelligence and Data Science.
+- 🎓 B.Tech in Artificial Intelligence & Data Science at Arka Jain University.
+- 📊 Aspiring Data Scientist with hands-on experience in Python, Machine Learning and Data Analytics.
 - 🔬 Project Intern at National Institute of Technology, Jamshedpur.
-- 📊 Interested in Data Science, Machine Learning and Predictive Analytics.
-- 🐍 Working with Python, SQL and data science libraries.
-- 🤖 Exploring Generative AI, RAG and LLM fundamentals.
-- 💡 Passionate about solving real-world problems through data-driven approaches.
+- 🤖 Interested in Predictive Analytics, Generative AI and Explainable AI.
+- 🚀 Building practical projects that turn data into meaningful solutions.
 
-<br/>
+> *Curious mind. Analytical thinking. Data-driven innovation.*
 
-<h2 align="center">🎓 Education</h2>
+---
+
+## 🛠️ Technical Skills
 
 <div align="center">
 
-**Arka Jain University | Jamshedpur**
+### Programming Languages
 
-B.Tech — Artificial Intelligence and Data Science
+<img src="https://skillicons.dev/icons?i=python,mysql" />
 
-2024 – 2028
+### Data Science & Analytics
 
-**CGPA: 9.25 / 10**
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+### Machine Learning & AI
+
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative_AI-6655A5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-3949AB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Explainable_AI-536DFE?style=for-the-badge"/>
+
+### Development & Databases
+
+<img src="https://skillicons.dev/icons?i=react,streamlit,sqlite,git,github,vscode" />
 
 </div>
 
 <details>
-<summary><b>📚 Relevant Coursework</b></summary>
-
-- Data Structures
-- Machine Learning
-- Statistics
-- Data Analytics
-- Database Management Systems
-- Artificial Intelligence
-
-</details>
-
----
-
-<h2 align="center">⚡ Technical Skills</h2>
-
-<p align="center"><sub>Explore the technologies and tools in my toolkit.</sub></p>
-
-<details open>
-<summary><b>🐍 Programming Languages</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python" height="42"/>
-<img src="https://skillicons.dev/icons?i=mysql" height="42"/>
-
-`Python` `SQL`
-
-</details>
-
-<details>
-<summary><b>📊 Data Science & Analytics</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=py" height="0"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white"/>
-
-</details>
-
-<details>
-<summary><b>🤖 Machine Learning & Explainable AI</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat"/>
-<img src="https://img.shields.io/badge/SHAP-005571?style=flat"/>
+<summary><b>📌 Explore my Machine Learning knowledge areas</b></summary>
 
 - Regression
 - Classification
@@ -113,198 +79,158 @@ B.Tech — Artificial Intelligence and Data Science
 - Feature Engineering
 - Model Evaluation
 - Explainable AI
-
-</details>
-
-<details>
-<summary><b>🧠 AI & Application Development</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react" height="42"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-
-`Generative AI` `RAG` `LLM Fundamentals`
-
-</details>
-
-<details>
-<summary><b>🗄️ Databases</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" height="42"/>
-
-`MySQL` `SQLite`
-
-</details>
-
-<details>
-<summary><b>⚙️ Tools & Platforms</b></summary>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" height="42"/>
-
-`Git` `GitHub` `VS Code` `Jupyter Notebook`
+- Predictive Modelling
 
 </details>
 
 ---
 
-<h2 align="center">💼 Experience</h2>
+## 🎓 Education
 
-<h3>🔬 Project Intern — National Institute of Technology, Jamshedpur</h3>
+**Arka Jain University, Jamshedpur**
 
-**2026 | Machine Learning / Data Science**
+B.Tech — Artificial Intelligence and Data Science
 
-- Worked on student dropout prediction and early identification of academically at-risk students.
-- Contributed to data preprocessing and model evaluation.
-- Worked on risk analysis, visualization and explainable predictions.
+<kbd>2024 – 2028</kbd> <kbd>3rd Year</kbd>
+
+**CGPA: 9.25 / 10**
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
+## 💼 Experience
 
-<p align="center"><sub>Click on each project to explore its details.</sub></p>
+### 🔬 Project Intern — National Institute of Technology, Jamshedpur
+
+<kbd>2026</kbd> · Machine Learning / Data Science
+
+- Worked on student dropout prediction and early identification of academically at-risk students using Machine Learning.
+- Contributed to data preprocessing, model evaluation and risk analysis.
+- Worked on visualization and explainable predictions.
+
+---
+
+## 🚀 Featured Projects
 
 <details open>
-<summary><b>01. 🛡️ EduShield AI</b> — Student Dropout Prediction & Early Warning System</summary>
+<summary><b>🎓 EduShield AI — Student Dropout Prediction & Early Warning System</b></summary>
+
+<img src="https://img.shields.io/badge/Machine_Learning-Project-6655A5?style=flat-square"/>
 
 **Tech Stack:** Python, Pandas, Scikit-learn, XGBoost, SHAP, Streamlit
 
-- Developed an ML-based system to identify student dropout risks.
-- Used academic, attendance, behavioral and financial factors.
-- Integrated SHAP explainability.
+- Developed a Machine Learning-based system to identify student dropout risks.
+- Analyzed academic, attendance, behavioral and financial factors.
+- Integrated SHAP explainability to understand model predictions.
 - Created an interactive dashboard for risk analysis and intervention recommendations.
 
-🔗 [Explore my GitHub profile for the project](https://github.com/basu0-1)
+🔗 [GitHub Profile](https://github.com/basu0-1)
 
 </details>
 
 <details>
-<summary><b>02. 💬 Sentiment Analysis</b> — NLP Text Classification</summary>
+<summary><b>💬 Sentiment Analysis — NLP Text Classification</b></summary>
 
 **Tech Stack:** Python, Machine Learning, NLP, Scikit-learn
 
 - Developed a text sentiment classification project.
-- Applied text preprocessing techniques.
-- Used NLP and ML to identify opinions expressed in textual data.
+- Applied text preprocessing and Natural Language Processing techniques.
+- Used Machine Learning to identify opinions expressed in textual data.
 
-🔗 [Explore my GitHub profile for the project](https://github.com/basu0-1)
+🔗 [GitHub Profile](https://github.com/basu0-1)
 
 </details>
 
 <details>
-<summary><b>03. 📈 ModelMatch AI</b> — Machine Learning Model Comparison Platform</summary>
+<summary><b>📈 ModelMatch AI — Machine Learning Model Comparison Platform</b></summary>
 
 **Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Streamlit, Plotly
 
 - Built an interactive platform for dataset exploration and model training.
-- Developed model performance comparison features.
-- Implemented evaluation, visualization and comparative reporting.
+- Implemented model performance comparison.
+- Developed model evaluation, visualization and comparative reporting features.
 
-🔗 [Explore my GitHub profile for the project](https://github.com/basu0-1)
+🔗 [GitHub Profile](https://github.com/basu0-1)
 
 </details>
 
 ---
 
-<h2 align="center">🏆 Hackathons & Activities</h2>
+## 🏆 Hackathons & Activities
+
+| Event | Role / Project |
+|---|---|
+| Smart India Hackathon 2026 | Team Leader · PrismForge |
+| Build With Bharat 5.0 | Participant |
+| Hack in Hills | Participant · QueueLess |
 
 <details>
-<summary><b>🇮🇳 Smart India Hackathon 2026 — Team Leader</b></summary>
+<summary><b>Explore hackathon projects</b></summary>
 
-**PrismForge | IP-SAKTI Sahayak**
+**🇮🇳 PrismForge — IP-SAKTI Sahayak**
 
 AI-based multilingual assistant for Ayurveda intellectual property and regulatory guidance, involving RAG and source-grounded responses.
 
-</details>
+**💡 QueueLess**
 
-<details>
-<summary><b>🚀 Build With Bharat 5.0 — Participant</b></summary>
-
-Contributed to team-based solution development and project pitching.
-
-</details>
-
-<details>
-<summary><b>💡 Hack in Hills — Team PrismForge</b></summary>
-
-**Project: QueueLess**
-
-Collaborated on solution development, problem-solving and team presentation.
+Collaborative solution development, problem-solving and team presentation.
 
 </details>
 
 ---
 
-<h2 align="center">🏅 Certifications & Achievements</h2>
+## 📜 Certifications & Achievements
 
-<div align="center">
-
-| Certification / Achievement | Organization |
-|:---|:---|
-| Python for Data Science | IBM |
-| Machine Learning | IBM |
-| Data Analytics Essentials | Cisco Networking Academy |
-| Tata Cummins Scholar | Tata Cummins |
-
-</div>
+- 🏅 Python for Data Science — IBM
+- 🏅 Machine Learning — IBM
+- 🏅 Data Analytics Essentials — Cisco Networking Academy
+- 🎓 Tata Cummins Scholar
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&hide_border=true&bg_color=00000000&title_color=9B8CFF&icon_color=70B7FF&text_color=C9D1D9&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=9B8CFF&icon_color=70B7FF&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=basu0-1&hide_border=true&background=00000000&ring=9B8CFF&fire=70B7FF&currStreakLabel=9B8CFF&sideLabels=C9D1D9&dates=8492A6"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=basu0-1&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=9B8CFF"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basu0-1&layout=compact&hide_border=true&bg_color=00000000&title_color=9B8CFF&text_color=C9D1D9"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=basu0-1&theme=tokyonight&hide_border=true&background=0D1117&ring=9B8CFF&fire=70B7FF&currStreakLabel=9B8CFF"/>
 
 </div>
 
 ---
 
-<h2 align="center">🐍 My Contribution Journey</h2>
+## 🐍 My Contribution Journey
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/basu0-1/basu0-1/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake"/>
+<img src="https://raw.githubusercontent.com/basu0-1/basu0-1/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
 
 </div>
 
 ---
 
-<h2 align="center">🌱 Currently Learning</h2>
-
 <div align="center">
 
-`Advanced Python` · `Deep Learning`
+### 🌱 Always Learning. Always Building.
 
-`Generative AI` · `Predictive Analytics`
-
-`Model Evaluation` · `RAG`
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Keep+Learning.+Keep+Building.;Every+Dataset+Has+a+Story.;Let's+Turn+Data+Into+Impact+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=8B9DFF&center=true&vCenter=true&width=550&lines=Explore+Data.+Discover+Insights.;Build+Intelligent+Solutions.;Make+Every+Project+Count." />
 
 <br/><br/>
 
-**"Data tells a story. My goal is to discover it, understand it, and turn it into meaningful solutions."**
+**"Turning curiosity into knowledge and data into impact."**
 
 <br/>
 
-<a href="https://github.com/basu0-1">Explore my work ↗</a>
+<a href="https://github.com/basu0-1">Explore My Work ↗</a>
 
 <br/><br/>
 
-<sub>Designed with curiosity, powered by data, and built with purpose. ✦</sub>
+<sub>Thanks for visiting my GitHub profile! ✨</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:6655A5,50:253B63,100:101827" width="100%"/>
 
 </div>
