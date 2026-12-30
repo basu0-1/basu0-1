@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=170&section=header&text=BASUMATI%20PRADHAN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=ASPIRING%20DATA%20SCIENTIST&descSize=19&descAlignY=68" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&center=true&vCenter=true&width=650&lines=Data+Science+%7C+Machine+Learning+%7C+AI;Turning+Data+into+Meaningful+Insights;Building+Intelligent+Data-Driven+Solutions;Learning+%E2%80%A2+Exploring+%E2%80%A2+Building+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&center=true&vCenter=true&width=650&lines=Data+Science+%7C+Machine+Learning;Python+%7C+SQL+%7C+Data+Analytics;Building+Intelligent+Data-Driven+Solutions;Exploring+AI+%7C+RAG+%7C+Generative+AI" />
 
 <br/>
 
@@ -24,152 +24,190 @@
 
 <div align="center">
 
-## 👩‍💻 About Me
+## 👩‍💻 ABOUT ME
 
 </div>
 
-- 🎓 B.Tech student specializing in **Artificial Intelligence & Data Science** at Arka Jain University.
-- 📊 Aspiring **Data Scientist** passionate about extracting meaningful insights from data.
-- 🤖 Exploring Machine Learning, Deep Learning, Artificial Intelligence and Generative AI.
-- 🐍 Developing programming and analytical skills using Python and SQL.
-- 🔍 Interested in statistical analysis, predictive modelling and data-driven problem solving.
-- 🚀 Building practical projects to solve real-world problems using data and AI.
-- 🌱 Committed to continuous learning and technical growth.
+🎓 B.Tech Artificial Intelligence and Data Science student at **Arka Jain University**, Jamshedpur.
+
+📊 Aspiring Data Scientist with hands-on experience in Python, Machine Learning and Data Analytics.
+
+🤖 Interested in building intelligent applications using Machine Learning, Generative AI and RAG.
+
+🔍 Experienced in data preprocessing, feature engineering, model evaluation and explainable AI.
+
+💡 Passionate about solving real-world problems through data-driven solutions.
+
+🚀 Project Intern at **National Institute of Technology, Jamshedpur**.
 
 ---
 
 <div align="center">
 
-## 🛠️ Technical Skills & Technologies
+## 🎓 EDUCATION
+
+**B.Tech – Artificial Intelligence and Data Science**
+
+Arka Jain University, Jamshedpur
+
+2024 – 2028
+
+CGPA: 9.25 / 10
 
 </div>
 
-### 💻 Programming & Query Languages
+---
+
+<div align="center">
+
+## 🛠️ TECHNICAL SKILLS
+
+</div>
+
+### 💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,c,mysql" />
+<img src="https://skillicons.dev/icons?i=python,mysql"/>
 </p>
 
 ### 📊 Data Science & Analytics
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 </p>
 
-### 🤖 Machine Learning & AI
+### 🤖 Machine Learning
 
 <p align="center">
-
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
-
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SHAP-005571?style=for-the-badge"/>
 </p>
 
-### 🗄️ Tools & Platforms
+`Regression` `Classification` `Clustering`
+
+`Feature Engineering` `Model Evaluation` `Explainable AI`
+
+### 🧠 AI & Application Development
 
 <p align="center">
+<img src="https://skillicons.dev/icons?i=react,streamlit"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+`Generative AI` `RAG` `LLM Fundamentals`
 
+### 🗄️ Databases
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
+</p>
+
+### ⚙️ Tools & Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter"/>
 </p>
 
 ---
 
 <div align="center">
 
-## 🎯 Areas of Interest
+## 💼 EXPERIENCE
+
+### Project Intern
+**National Institute of Technology, Jamshedpur | 2026**
 
 </div>
 
-<table align="center">
-<tr>
-<td align="center" width="33%">
-
-### 📊 Data Science
-
-Data Analysis
-
-Statistical Learning
-
-Data Visualization
-
-Predictive Analytics
-
-</td>
-
-<td align="center" width="33%">
-
-### 🤖 Artificial Intelligence
-
-Machine Learning
-
-Deep Learning
-
-Generative AI
-
-Neural Networks
-
-</td>
-
-<td align="center" width="33%">
-
-### 🔬 Data Engineering
-
-SQL & Databases
-
-Data Processing
-
-Feature Engineering
-
-ETL Fundamentals
-
-</td>
-</tr>
-</table>
+- Worked on student dropout prediction and early identification of academically at-risk students using Machine Learning.
+- Contributed to data preprocessing, model evaluation and risk analysis.
+- Worked on data visualization and explainable predictions.
+- Explored data-driven approaches for supporting early student interventions.
 
 ---
 
 <div align="center">
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
 </div>
 
-| Project | Description |
-|---|---|
-| **EduShield AI** | AI-powered student dropout prediction and early warning system. |
-| **CareerCompass AI** | AI-based career guidance and recommendation platform. |
-| **AEGIS-X** | An ongoing technology-driven project. |
-| **Retail Sales Intelligence** | Data analytics and business insights using SQL and data visualization. |
+### 1. EduShield AI
+**Student Dropout Prediction & Early Warning System**
+
+`Python` `Pandas` `Scikit-learn` `XGBoost` `SHAP` `Streamlit`
+
+- Developed a Machine Learning-based system to identify student dropout risks.
+- Analyzed academic, attendance, behavioral and financial factors.
+- Integrated SHAP explainability for understanding model predictions.
+- Built an interactive dashboard for risk analysis and intervention recommendations.
+
+### 2. Sentiment Analysis
+
+`Python` `Machine Learning` `NLP` `Scikit-learn`
+
+- Developed a text sentiment classification project using NLP and Machine Learning.
+- Applied text preprocessing techniques.
+- Classified textual data to identify expressed opinions and sentiments.
+
+### 3. ModelMatch AI
+**Machine Learning Model Comparison Platform**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Streamlit` `Plotly`
+
+- Built an interactive platform for dataset exploration and model training.
+- Implemented machine learning model performance comparison.
+- Developed evaluation, visualization and comparative reporting features.
+- Enabled identification of the best-performing model for a dataset.
 
 ---
 
 <div align="center">
 
-## 📚 Currently Learning
-
-`Advanced Python` • `Statistics` • `SQL`
-
-`Machine Learning` • `Deep Learning`
-
-`Data Visualization` • `Generative AI`
-
-`Model Evaluation` • `Feature Engineering`
+## 🏆 HACKATHONS & ACTIVITIES
 
 </div>
+
+**Smart India Hackathon 2026 — Team Leader**
+
+Project: PrismForge (IP-SAKTI Sahayak)
+
+- Worked on an AI-based multilingual assistant for Ayurveda intellectual property and regulatory guidance.
+- Involved RAG and source-grounded responses.
+
+**Build With Bharat 5.0 — Participant**
+
+- Participated in national-level hackathon solution development and project pitching.
+
+**Hack in Hills — Participant**
+
+Project: QueueLess | Team PrismForge
+
+- Collaborated on solution development, problem-solving and team presentation.
 
 ---
 
 <div align="center">
 
-## 📊 GitHub Statistics
+## 📜 CERTIFICATIONS & ACHIEVEMENTS
+
+</div>
+
+- 🏅 Python for Data Science — IBM
+- 🏅 Machine Learning — IBM
+- 🏅 Data Analytics Essentials — Cisco Networking Academy
+- 🎓 Tata Cummins Scholar
+
+---
+
+<div align="center">
+
+## 📊 GITHUB STATISTICS
 
 <img src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" width="48%"/>
 
@@ -187,17 +225,23 @@ ETL Fundamentals
 
 <div align="center">
 
-## 💡 My Data Science Philosophy
+## 🌱 CURRENT FOCUS
 
-> **"Data tells a story. My goal is to discover it, understand it, and turn it into meaningful solutions."**
+`Data Science` • `Machine Learning` • `Data Analytics`
+
+`Deep Learning` • `Generative AI` • `RAG`
+
+`Predictive Modelling` • `Real-World AI Applications`
 
 <br/>
 
-`📊 Data` &nbsp; `🔍 Insights` &nbsp; `🤖 Intelligence` &nbsp; `🚀 Innovation`
+> "Turning data into insights, insights into intelligence, and intelligence into impact."
 
-<br/><br/>
+<br/>
 
-<sub>🌱 Learning Every Day | Building Real-World Projects | Growing as a Data Scientist</sub>
+**Learning | Building | Experimenting | Growing**
+
+<sub>Thank you for visiting my GitHub profile! ⭐</sub>
 
 </div>
 
