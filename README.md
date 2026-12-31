@@ -1,45 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0B1220,50:1D4ED8,100:7C3AED&text=Basumati%20Pradhan&fontColor=FFFFFF&fontSize=48&fontAlignY=45&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20AI&descSize=16&descAlignY=65&animation=fadeIn" width="100%"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights;Building+Intelligent+Solutions;Exploring+Machine+Learning;Learning+Something+New+Every+Day" />
-
-<br/><br/>
-
-<a href="https://github.com/basu0-1">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:basumatipradhan06@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<table width="92%" border="0" cellpadding="18" cellspacing="0">
+<table width="850" border="0" cellpadding="0" cellspacing="0">
 <tr>
 <td bgcolor="#0B1220">
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:0B1220,50:1D4ED8,100:7C3AED&text=Basumati%20Pradhan&fontColor=FFFFFF&fontSize=43&animation=fadeIn&fontAlignY=45&desc=Artificial%20Intelligence%20%26%20Data%20Science&descSize=14&descAlignY=65" width="100%"/>
+
+<p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=550&lines=Data+Science+Enthusiast;Machine+Learning+Explorer;Building+AI-Powered+Applications;Turning+Ideas+Into+Intelligent+Solutions"/>
+</p>
+
+<p>
+<a href="https://github.com/basu0-1">
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
+<img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:basumatipradhan06@gmail.com">
+<img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+<br/>
+
+<table width="94%" border="0" cellpadding="15" cellspacing="0">
+<tr>
+<td bgcolor="#14213A">
 
 <h2 align="center">✦ ABOUT ME</h2>
 
 <p align="center">
-Hello! I'm <b>Basumati Pradhan</b>, an Artificial Intelligence & Data Science student passionate about exploring data, understanding patterns, and building intelligent solutions.
+Hey there! I'm <b>Basumati Pradhan</b> 👋
 </p>
 
 <p align="center">
-I enjoy working with Python, exploring machine learning algorithms, developing data-driven applications, and continuously expanding my technical knowledge.
+An AI & Data Science student passionate about data, machine learning, and intelligent technologies.
 </p>
 
 <p align="center">
-<b>My focus:</b> Learn • Build • Experiment • Improve
+I love exploring datasets, discovering patterns, experimenting with algorithms, and transforming ideas into practical applications.
+</p>
+
+<p align="center">
+<b>Explore. Learn. Build. Repeat.</b>
 </p>
 
 </td>
@@ -48,44 +54,44 @@ I enjoy working with Python, exploring machine learning algorithms, developing d
 
 <br/>
 
-<table width="92%" border="0" cellpadding="18" cellspacing="0">
+<table width="94%" border="0" cellpadding="15" cellspacing="0">
 <tr>
-<td bgcolor="#101B30">
+<td bgcolor="#14213A">
 
-<h2 align="center">✦ TECHNICAL TOOLKIT</h2>
+<h2 align="center">✦ MY TECH STACK</h2>
 
-<h3 align="center">Programming & Data Analysis</h3>
+<h3 align="center">Programming & Data</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,mysql,sqlite&theme=dark"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas"/>
-<img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=flat-square&logo=numpy"/>
-<img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square"/>
-<img src="https://img.shields.io/badge/Seaborn-Visualization-4C72B0?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
 </p>
 
 <h3 align="center">Machine Learning & AI</h3>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-Boosting-EC6B23?style=flat-square"/>
-<img src="https://img.shields.io/badge/NLP-Text%20Analytics-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/SHAP-Explainable%20AI-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square"/>
+<img src="https://img.shields.io/badge/NLP-6C63FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Explainable%20AI-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative%20AI-0E7490?style=flat-square"/>
 </p>
 
-<h3 align="center">Development & Visualization</h3>
+<h3 align="center">Tools & Development</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=streamlit,react,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=streamlit,react,git,github,vscode,jupyter&theme=dark"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-Data%20Handling-217346?style=flat-square&logo=microsoftexcel"/>
-<img src="https://img.shields.io/badge/Jupyter-Notebooks-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel"/>
 </p>
 
 </td>
@@ -94,125 +100,128 @@ I enjoy working with Python, exploring machine learning algorithms, developing d
 
 <br/>
 
-<table width="92%" border="0" cellpadding="18" cellspacing="0">
+<table width="94%" border="0" cellpadding="15" cellspacing="0">
 <tr>
-<td bgcolor="#0B1220">
+<td bgcolor="#14213A">
 
-<h2 align="center">✦ FEATURED PROJECTS</h2>
-
-<p align="center">
-A few projects where I explore data, apply machine learning, and turn ideas into working applications.
-</p>
+<h2 align="center">✦ SELECTED PROJECTS</h2>
 
 <table width="100%" border="0" cellpadding="12" cellspacing="8">
 
 <tr>
-<td bgcolor="#17243A" width="100%">
+<td bgcolor="#1B2B48">
 
-<h3>01 · EduShield AI</h3>
+<h3>01 / EduShield AI</h3>
 
-<p><b>Student Dropout Prediction & Early Warning System</b></p>
+<b>Student Dropout Prediction & Early Warning System</b>
 
 <p>
-An AI-powered system designed to identify students who may be at risk of dropping out using academic, attendance, behavioural, and financial indicators.
+An AI-powered solution that identifies students at risk of dropping out using academic, attendance, behavioural, and financial indicators.
 </p>
 
 <p>
-<b>Highlights:</b> Risk prediction, Explainable AI, SHAP-based insights, interactive dashboard.
+<b>Key Features</b>
 </p>
 
+- Student risk prediction
+- Explainable AI with SHAP
+- Interactive insights dashboard
+
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square"/>
 <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square"/>
 <img src="https://img.shields.io/badge/SHAP-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square"/>
 </p>
 
 </td>
 </tr>
 
 <tr>
-<td bgcolor="#17243A">
+<td bgcolor="#1B2B48">
 
-<h3>02 · ModelMatch AI</h3>
+<h3>02 / ModelMatch AI</h3>
 
-<p><b>Machine Learning Model Comparison Platform</b></p>
+<b>Machine Learning Model Comparison Platform</b>
 
 <p>
-An interactive platform for exploring datasets, training machine learning models, evaluating performance, and comparing different algorithms.
+An interactive platform to explore datasets, train machine learning algorithms, evaluate results, and compare model performance.
 </p>
 
 <p>
-<b>Highlights:</b> Dataset exploration, model evaluation, performance comparison, interactive visualizations.
+<b>Key Features</b>
 </p>
 
+- Dataset exploration
+- Model training and evaluation
+- Performance comparison and visualization
+
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square"/>
 </p>
 
 </td>
 </tr>
 
 <tr>
-<td bgcolor="#17243A">
+<td bgcolor="#1B2B48">
 
-<h3>03 · Sentiment Analysis</h3>
+<h3>03 / Sentiment Analysis</h3>
 
-<p><b>Text-Based Sentiment Classification</b></p>
+<b>Text-Based Sentiment Classification</b>
 
 <p>
-A machine learning and NLP project focused on analysing textual data, processing language, and classifying sentiment from text.
+A Natural Language Processing project focused on analysing textual data and classifying sentiment using machine learning techniques.
 </p>
 
 <p>
-<b>Highlights:</b> Text preprocessing, feature extraction, NLP, sentiment classification.
+<b>Key Features</b>
 </p>
 
+- Text preprocessing
+- NLP-based feature extraction
+- Sentiment classification
+
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
 <img src="https://img.shields.io/badge/NLP-6C63FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square"/>
 </p>
 
 </td>
 </tr>
 
 </table>
+
 </td>
 </tr>
 </table>
 
 <br/>
 
-<table width="92%" border="0" cellpadding="18" cellspacing="0">
+<table width="94%" border="0" cellpadding="15" cellspacing="0">
 <tr>
-<td bgcolor="#101B30">
+<td bgcolor="#14213A">
 
-<h2 align="center">✦ CURRENT LEARNING JOURNEY</h2>
+<h2 align="center">✦ CURRENTLY EXPLORING</h2>
 
 <p align="center">
-<img src="https://img.shields.io/badge/01-Advanced%20Machine%20Learning-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-6D28D9?style=for-the-badge"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/02-Deep%20Learning-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative%20AI-0E7490?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Advanced%20Data%20Science-334155?style=for-the-badge"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/03-Generative%20AI-0E7490?style=for-the-badge"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/04-Data%20Science%20Projects-334155?style=for-the-badge"/>
-</p>
-
-<p align="center">
-Always curious. Always learning. Always building.
+Learning new concepts and applying them through hands-on projects.
 </p>
 
 </td>
@@ -221,22 +230,22 @@ Always curious. Always learning. Always building.
 
 <br/>
 
-<table width="92%" border="0" cellpadding="18" cellspacing="0">
+<table width="94%" border="0" cellpadding="15" cellspacing="0">
 <tr>
-<td bgcolor="#0B1220">
+<td bgcolor="#14213A">
 
-<h2 align="center">✦ GITHUB ACTIVITY</h2>
+<h2 align="center">✦ GITHUB OVERVIEW</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=60A5FA&icon_color=A78BFA&text_color=CBD5E1" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=14213A&title_color=60A5FA&icon_color=A78BFA&text_color=CBD5E1" width="100%"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=basu0-1&theme=tokyonight&hide_border=true&background=0B1220&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basu0-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=14213A&title_color=60A5FA&text_color=CBD5E1" width="80%"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basu0-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1" width="70%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=basu0-1&theme=tokyonight&hide_border=true&background=14213A&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA" width="100%"/>
 </p>
 
 </td>
@@ -245,31 +254,32 @@ Always curious. Always learning. Always building.
 
 <br/>
 
-<table width="92%" border="0" cellpadding="18" cellspacing="0">
+<table width="94%" border="0" cellpadding="15" cellspacing="0">
 <tr>
-<td bgcolor="#101B30">
+<td bgcolor="#14213A">
 
 <h2 align="center">✦ LET'S CONNECT</h2>
 
 <p align="center">
-I'm always open to learning, collaborating, sharing ideas, and connecting with people who love technology and innovation.
+Have an interesting idea or want to collaborate?
+</p>
+
+<p align="center">
+Let's connect and create something meaningful!
 </p>
 
 <p align="center">
 <a href="https://github.com/basu0-1">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-111827?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/Explore%20GitHub-111827?style=for-the-badge&logo=github"/>
 </a>
-</p>
-
-<p align="center">
 <a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 </p>
 
 <p align="center">
 <a href="mailto:basumatipradhan06@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Drop%20an%20Email-7C3AED?style=for-the-badge&logo=gmail"/>
 </a>
 </p>
 
@@ -280,9 +290,15 @@ I'm always open to learning, collaborating, sharing ideas, and connecting with p
 <br/>
 
 <p align="center">
-<i>"Great things are built one experiment, one idea, and one line of code at a time."</i>
+<i>"Turning curiosity into knowledge, and knowledge into impact."</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1D4ED8,100:7C3AED&height=110&section=footer"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1D4ED8,100:7C3AED&height=100&section=footer" width="100%"/>
+
+</td>
+</tr>
+</table>
 
 </div>
