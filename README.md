@@ -1,164 +1,211 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:243B55,100:536DFE&height=200&section=header&text=Basumati%20Pradhan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Science%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:172B4D,100:536DFE&height=210&section=header&text=Basumati%20Pradhan&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=65&descColor=C5D5FF&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=8B9DFF&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+Data+Science;Learning+Machine+Learning+Step+by+Step;Turning+Data+into+Meaningful+Insights;Building+Projects+and+Learning+Every+Day" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=91A9FF&center=true&vCenter=true&width=600&lines=Exploring+Data+Science+%F0%9F%93%8A;Learning+Machine+Learning+%F0%9F%A4%96;Finding+Patterns+Behind+Data+%E2%9C%A8;Building+One+Project+At+A+Time+%F0%9F%92%BB" />
+
+<br/><br/>
+
+<a href="https://github.com/basu0-1">
+<img src="https://img.shields.io/badge/GitHub-Profile-172B4D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-243B55?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## ✦ About Me
 
-Hi! I'm **Basumati Pradhan**, an AI & Data Science student passionate about exploring data, understanding patterns, and building intelligent solutions.
+Hello! I'm **Basumati Pradhan**, an Artificial Intelligence & Data Science student who enjoys exploring data and discovering how it can be transformed into meaningful insights.
 
-- 📊 Interested in Data Science and Machine Learning.
-- 🐍 Working with Python and SQL.
-- 🤖 Exploring predictive modelling and AI applications.
-- 📈 Enjoy learning through practical projects.
-- 🌱 Always curious to learn something new.
+I'm interested in understanding patterns, developing predictive models, and creating practical applications using data-driven approaches.
+
+- 📊 Exploring Data Science and Machine Learning.
+- 🐍 Working with Python, SQL and data analysis libraries.
+- 🤖 Learning AI concepts and predictive modelling.
+- 💡 Building practical projects to strengthen my understanding.
+- 🌱 Continuously learning, experimenting and improving.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## ✦ My Technical Toolkit
 
-### Programming
-<p>
+<div align="center">
+
+### Programming Languages
+
 <img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" />
-</p>
+
+<br/><br/>
 
 ### Data Science & Analytics
-<p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-</p>
+
+<img src="https://img.shields.io/badge/Pandas-172B4D?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-243B55?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-344E75?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Seaborn-536DFE?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-243B55?style=for-the-badge&logo=powerbi&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-172B4D?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+
+<br/><br/>
 
 ### Machine Learning & AI
-<p>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-243B55?style=flat-square&logo=googlecolab&logoColor=white" />
-<img src="https://img.shields.io/badge/Generative_AI-536DFE?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-5C6BC0?style=flat-square&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/Explainable_AI-3949AB?style=flat-square&logoColor=white" />
-</p>
+
+<img src="https://img.shields.io/badge/Scikit--learn-243B55?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-536DFE?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-344E75?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Explainable_AI-172B4D?style=for-the-badge&logoColor=white" />
+
+<br/><br/>
 
 ### Development & Tools
-<p>
+
 <img src="https://skillicons.dev/icons?i=streamlit,react,sqlite,git,github,vscode&theme=dark" />
-<img src="https://skillicons.dev/icons?i=jupyter&theme=dark" />
-</p>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## ✦ Selected Projects
 
-### 1. EduShield AI
+<div align="center">
+
+### 01 · EduShield AI
 **Student Dropout Prediction & Early Warning System**
 
-An AI-powered application designed to identify students who may be at risk of dropping out and provide insights to support timely intervention.
+<img src="https://img.shields.io/badge/Domain-Education%20%26%20AI-243B55?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Predictive%20Analytics-536DFE?style=flat-square" />
 
-**Key Features**
+</div>
+
+An AI-powered application designed to identify students who may be at risk of dropping out through data-driven predictions and explainable insights.
+
+**Highlights**
 - Student dropout risk prediction.
 - Data preprocessing and analysis.
 - Explainable predictions using SHAP.
 - Interactive dashboard for risk insights.
 
-**Technologies:** Python, Pandas, Scikit-learn, XGBoost, SHAP, Streamlit.
+**Tech:** Python · Pandas · Scikit-learn · XGBoost · SHAP · Streamlit
 
 ---
 
-### 2. ModelMatch AI
+<div align="center">
+
+### 02 · ModelMatch AI
 **Machine Learning Model Comparison Platform**
 
-An interactive platform that helps explore datasets, train machine learning models, and compare their performance.
+<img src="https://img.shields.io/badge/Domain-Machine%20Learning-243B55?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Model%20Evaluation-536DFE?style=flat-square" />
 
-**Key Features**
+</div>
+
+An interactive platform for exploring datasets, training machine learning models and comparing their performance through visual analysis.
+
+**Highlights**
 - Dataset exploration.
 - Model training and evaluation.
 - Performance comparison.
 - Interactive visualizations.
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Streamlit, Plotly.
+**Tech:** Python · Pandas · NumPy · Scikit-learn · Streamlit · Plotly
 
 ---
 
-### 3. Sentiment Analysis
+<div align="center">
+
+### 03 · Sentiment Analysis
 **Text Classification using Machine Learning**
 
-A Natural Language Processing project focused on analysing text and identifying its sentiment.
+<img src="https://img.shields.io/badge/Domain-NLP-243B55?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-Text%20Classification-536DFE?style=flat-square" />
 
-**Key Features**
+</div>
+
+A Natural Language Processing project focused on analysing text and identifying sentiment using machine learning techniques.
+
+**Highlights**
 - Text preprocessing.
 - Natural Language Processing.
 - Sentiment classification.
 - Machine learning-based prediction.
 
-**Technologies:** Python, NLP, Scikit-learn, Machine Learning.
+**Tech:** Python · NLP · Scikit-learn · Machine Learning
 
 ---
 
-## 📚 Currently Exploring
-
-- Advanced Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Data Analysis and Visualization
-- Generative AI and RAG
-
----
-
-## 📊 GitHub Overview
+## ✦ Currently Exploring
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" />
-
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=basu0-1&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basu0-1&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+| Area | Learning Focus |
+|:---|:---|
+| 📊 Data Science | Data Analysis & Statistical Understanding |
+| 🤖 Machine Learning | Advanced Algorithms & Model Evaluation |
+| 🧠 Deep Learning | Neural Networks & Fundamentals |
+| 💬 NLP | Text Processing & Language Models |
+| ✨ Generative AI | LLMs & Retrieval-Augmented Generation |
 
 </div>
 
 ---
 
-## 🐍 Contribution Journey
+## ✦ GitHub Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/basu0-1/basu0-1/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=basu0-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=91A9FF&icon_color=91A9FF&text_color=DCE6F7" />
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=basu0-1&theme=tokyonight&hide_border=true&background=0B1220&ring=536DFE&fire=91A9FF&currStreakLabel=91A9FF" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=basu0-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=91A9FF&text_color=DCE6F7" />
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+## ✦ A Little Contribution Magic
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/basu0-1/basu0-1/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution animation" />
+
+</div>
+
+---
+
+## ✦ Find Me Around the Web
+
+<div align="center">
+
+<a href="https://github.com/basu0-1">
+<img src="https://img.shields.io/badge/GitHub-Explore-172B4D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <a href="https://www.linkedin.com/in/basumati-pradhan-82b994330/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-243B55?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-243B55?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-&nbsp;
+
 <a href="mailto:basumatipradhan06@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say_Hello-536DFE?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/basu0-1">
-<img src="https://img.shields.io/badge/GitHub-Follow-30363D?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Say_Hello-536DFE?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**Thanks for visiting my profile!**
+**Thanks for stopping by!** ✨
 
-*Learning • Building • Exploring • Growing*
+*Curious mind. Continuous learning. Meaningful projects.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:536DFE,50:243B55,100:101827&height=100&section=footer" width="100%" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:536DFE,50:243B55,100:0B1220&height=120&section=footer" width="100%" />
 
 </div>
